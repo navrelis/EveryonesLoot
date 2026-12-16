@@ -1,0 +1,11 @@
+{
+  "required_mods": ["mns"],
+  "entries": [
+    { "tables": ["mns:chests/empty"], "exclude": true },
+    { "tables": ["mns:chests/**treasure*", "mns:chests/**epic*", "mns:chests/**rare*"], "pool": "everyonesloot:nether", "rolls": 2 },
+    { "tables": ["mns:chests/**brewing*"], "pool": "everyonesloot:nether", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["mns:vaults/**ominous*"], "pool": "everyonesloot:nether", "rolls": 2 },
+    { "tables": ["mns:vaults/**"], "pool": "everyonesloot:nether", "rolls": 1 },
+    { "tables": ["mns:chests/**"], "pool": "everyonesloot:nether", "rolls": 1 }
+  ]
+}

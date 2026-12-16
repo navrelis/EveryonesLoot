@@ -1,0 +1,7 @@
+{
+  "required_mods": ["betterjungletemples"],
+  "entries": [
+    { "tables": ["betterjungletemples:chests/treasure"], "pool": "everyonesloot:overworld_rare", "rolls": 2 },
+    { "tables": ["betterjungletemples:chests/campsite"], "pool": "everyonesloot:overworld_common", "rolls": 1 }
+  ]
+}

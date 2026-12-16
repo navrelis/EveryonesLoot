@@ -1,0 +1,6 @@
+{
+  "required_mods": ["betteroceanmonuments"],
+  "entries": [
+    { "tables": ["betteroceanmonuments:chests/*"], "pool": "everyonesloot:ocean", "rolls": 1 }
+  ]
+}

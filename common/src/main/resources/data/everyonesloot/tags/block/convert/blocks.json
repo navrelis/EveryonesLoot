@@ -1,0 +1,11 @@
+{
+  "values": [
+    "#everyonesloot:convert/barrels",
+    "#everyonesloot:convert/chests",
+    "#everyonesloot:convert/trapped_chests",
+    "#everyonesloot:convert/shulkers",
+    "#everyonesloot:convert/sands",
+    "#everyonesloot:convert/gravels",
+    "#everyonesloot:convert/pots"
+  ]
+}

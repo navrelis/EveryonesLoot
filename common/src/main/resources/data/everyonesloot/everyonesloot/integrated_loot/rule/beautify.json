@@ -1,0 +1,6 @@
+{
+  "required_mods": ["beautify"],
+  "entries": [
+    { "tables": ["beautify:chests/botanist/*"], "pool": "everyonesloot:village", "rolls": { "min": 0, "max": 1 } }
+  ]
+}

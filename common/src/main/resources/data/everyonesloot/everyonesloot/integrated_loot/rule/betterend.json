@@ -1,0 +1,7 @@
+{
+  "required_mods": ["betterend"],
+  "entries": [
+    { "tables": ["betterend:chests/end_village_bonus_loot"], "pool": "everyonesloot:end", "rolls": 2 },
+    { "tables": ["betterend:chests/*"], "pool": "everyonesloot:end", "rolls": 1 }
+  ]
+}

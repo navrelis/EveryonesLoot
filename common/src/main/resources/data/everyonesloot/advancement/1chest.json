@@ -1,0 +1,26 @@
+{
+  "parent": "everyonesloot:root",
+  "criteria": {
+    "opened_chest": {
+      "trigger": "everyonesloot:chest_opened"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "lootr.advancements.1chest.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "everyonesloot:lootr_chest"
+    },
+    "title": {
+      "translate": "lootr.advancements.1chest.title"
+    }
+  },
+  "requirements": [
+    [
+      "opened_chest"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

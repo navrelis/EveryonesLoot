@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "everyonesloot",
+  "provides": [
+    "lootr"
+  ],
+  "version": "${version}",
+  "name": "Everyone's Loot",
+  "description": "${mod_description}",
+  "authors": [
+    "navrelis"
+  ],
+  "contributors": [
+    "Noobanidus (original Lootr)"
+  ],
+  "accessWidener": "everyonesloot.accesswidener",
+  "contact": {
+    "homepage": "https://github.com/navrelis/EveryonesLoot",
+    "sources": "https://github.com/navrelis/EveryonesLoot",
+    "issues": "https://github.com/navrelis/EveryonesLoot/issues"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "noobanidus.mods.lootr.fabric.Lootr"
+    ],
+    "client": [
+      "noobanidus.mods.lootr.fabric.LootrClient"
+    ],
+    "modmenu": [
+      "noobanidus.mods.lootr.fabric.integration.ModMenuIntegration"
+    ],
+    "jade": [
+      "noobanidus.mods.lootr.common.integration.jade.LootrWailaPlugin"
+    ]
+  },
+  "mixins": [
+    "lootr-common.mixins.json",
+    "lootr-fabric.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "fabric": ">=0.100.3",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21",
+    "cloth-config": ">=15.0.127"
+  }
+}

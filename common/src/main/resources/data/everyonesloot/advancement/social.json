@@ -1,0 +1,49 @@
+{
+  "parent": "everyonesloot:1chest",
+  "criteria": {
+    "opened_barrel": {
+      "conditions": {
+        "advancement": "everyonesloot:1barrel"
+      },
+      "trigger": "everyonesloot:advancement"
+    },
+    "opened_cart": {
+      "conditions": {
+        "advancement": "everyonesloot:1cart"
+      },
+      "trigger": "everyonesloot:advancement"
+    },
+    "opened_chest": {
+      "conditions": {
+        "advancement": "everyonesloot:1chest"
+      },
+      "trigger": "everyonesloot:advancement"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "lootr.advancements.social.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "count": 1,
+      "id": "minecraft:enchanted_golden_apple"
+    },
+    "title": {
+      "translate": "lootr.advancements.social.title"
+    }
+  },
+  "requirements": [
+    [
+      "opened_chest"
+    ],
+    [
+      "opened_barrel"
+    ],
+    [
+      "opened_cart"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

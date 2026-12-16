@@ -1,0 +1,56 @@
+Everyone's Loot: licence of artwork and other resources
+=======================================================
+
+Everyone's Loot is based on Lootr (see CREDITS.md). The notice of the original Lootr for its
+assets was:
+
+    All Lootr Assets are ARR (All Rights Reserved).
+
+No artwork or translations of the original Lootr and no texture of Minecraft are included.
+
+1. Artwork: MIT
+---------------
+
+All images in the mod jar and under art/ and datapacks/ were drawn for this mod by navrelis
+and are released under the MIT licence of the file LICENSE (Copyright (c) 2026 navrelis):
+
+  - the textures under common/src/main/resources/assets/everyonesloot/textures/;
+  - the mod icons fabric/src/main/resources/icon.png and neoforge/src/main/resources/icon.png
+    and the pack icons datapacks/*/pack.png;
+  - the logo and title under art/logo/;
+  - the contact sheets and previews in art/preview/;
+  - the trophy model common/src/main/resources/assets/everyonesloot/models/block/trophy.json.
+
+The textures and the trophy model are written by art/generate.py, which draws from its own
+palettes and pixel grids and does not read any file of the original Lootr.
+
+2. Language files
+-----------------
+
+assets/everyonesloot/lang/en_us.json started from English text that Lootr's MIT-licensed data
+generator produced and is MIT. assets/everyonesloot/lang/de_de.json was written new (MIT).
+
+3. Data files
+-------------
+
+The files under data/ (tags, loot tables, advancements) and the optional data packs in
+datapacks/ come from Lootr's MIT-licensed data generator or were written for this mod (MIT).
+
+4. Block state and model files
+------------------------------
+
+The block state, block model and item model files under assets/everyonesloot/ were written for
+this mod (MIT). Six of them are one-line statements that the game's format allows only one way
+to write and that are therefore identical to Lootr's:
+
+  - blockstates/decorated_pot.json, lootr_chest.json, lootr_inventory.json, lootr_shulker.json
+    and lootr_trapped_chest.json: one variant that points at one model (apart from the namespace);
+  - models/item/trophy.json: one parent line that names the trophy model.
+
+5. Everything else
+------------------
+
+All source code, build files and documentation: MIT, see LICENSE. The code of Lootr itself
+is MIT, Copyright (c) 2018 as stated there.
+
+The build puts this file and LICENSE at the root of the jar.

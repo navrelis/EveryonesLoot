@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "everyonesloot:shulker"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "everyonesloot:shulker_opened"
+    }
+  ]
+}

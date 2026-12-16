@@ -1,0 +1,8 @@
+{
+  "required_mods": ["medievalend"],
+  "entries": [
+    { "tables": ["medievalend:*barrer*", "medievalend:*barrier*"], "pool": "everyonesloot:end", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["medievalend:end_pyramid"], "pool": "everyonesloot:end", "rolls": 2 },
+    { "tables": ["medievalend:end_*", "medievalend:ship_*"], "pool": "everyonesloot:end", "rolls": 1 }
+  ]
+}

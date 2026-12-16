@@ -1,0 +1,4 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "everyonesloot:entity/item_frame_empty"
+}

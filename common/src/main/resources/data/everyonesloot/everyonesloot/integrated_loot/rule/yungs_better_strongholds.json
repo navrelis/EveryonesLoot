@@ -1,0 +1,10 @@
+{
+  "required_mods": ["betterstrongholds"],
+  "entries": [
+    { "tables": ["betterstrongholds:chests/treasure"], "pool": "everyonesloot:overworld_rare", "rolls": 2 },
+    { "tables": ["betterstrongholds:chests/*library*"], "pool": "everyonesloot:overworld_rare", "rolls": 1 },
+    { "tables": ["betterstrongholds:chests/mess"], "pool": "everyonesloot:village", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["betterstrongholds:chests/trap"], "pool": "everyonesloot:overworld_common", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["betterstrongholds:chests/*"], "pool": "everyonesloot:overworld_common", "rolls": 1 }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "everyonesloot:block/trophy"
+    },
+    "facing=east": {
+      "model": "everyonesloot:block/trophy",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "everyonesloot:block/trophy",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "everyonesloot:block/trophy",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Every player gets their own loot from chests, barrels and other loot containers. Also extra loot for structure chests, item bans and a loot table check. Minecraft 1.21.1, Fabric and NeoForge.

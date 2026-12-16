@@ -1,0 +1,51 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# vim
+*~
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+/runs
+/deps
+/flatdir
+
+# Files from Forge MDK
+forge*changelog.txt
+.factorypath
+
+# songs
+*.ogg
+
+# Misc
+CHANGELOG_OLD.md
+oxipng.exe
+
+datapacks/*/.cache/
+datapacks/*/*.zip
+datapacks/*.zip
+# local status board, not published
+.knowledge/
+
+# Gradle: every loader folder (fabric/, neoforge/, forge/) is its own build; <loader>/release/ is tracked
+**/build/
+**/.gradle/
+**/run/
+**/run-*/

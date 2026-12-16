@@ -1,0 +1,79 @@
+{
+  "required_mods": ["repurposed_structures"],
+  "entries": [
+    { "tables": ["repurposed_structures:chests/lucky_pool"], "exclude": true },
+    { "tables": ["repurposed_structures:dispensers/**"], "exclude": true },
+    { "tables": ["repurposed_structures:chests/ancient_cities/nether"], "pool": "everyonesloot:nether", "rolls": 2 },
+    { "tables": ["repurposed_structures:chests/ancient_cities/nether_magma_box"], "pool": "everyonesloot:nether", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["repurposed_structures:chests/ancient_cities/end"], "pool": "everyonesloot:end", "rolls": 2 },
+    { "tables": ["repurposed_structures:chests/ancient_cities/end_spawner_box"], "pool": "everyonesloot:end", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["repurposed_structures:chests/ancient_cities/ocean"], "pool": "everyonesloot:overworld_rare", "rolls": 2 },
+    { "tables": ["repurposed_structures:chests/ancient_cities/ocean_ice_box"], "pool": "everyonesloot:overworld_common", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["repurposed_structures:chests/bastions/underground/treasure"], "pool": "everyonesloot:nether", "rolls": 2 },
+    { "tables": ["repurposed_structures:chests/bastions/underground/*", "repurposed_structures:chests/cities/nether"], "pool": "everyonesloot:nether", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/cities/overworld", "repurposed_structures:chests/fortresses/*"], "pool": "everyonesloot:overworld_common", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/dungeons/nether"], "pool": "everyonesloot:nether", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/dungeons/ocean"], "pool": "everyonesloot:ocean", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/dungeons/*"], "pool": "everyonesloot:overworld_common", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/igloos/*"], "pool": "everyonesloot:overworld_common", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["repurposed_structures:chests/mansions/*_storage"], "pool": "everyonesloot:village", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["repurposed_structures:chests/mansions/*"], "pool": "everyonesloot:overworld_rare", "rolls": 1 },
+    {
+      "tables": [
+        "repurposed_structures:chests/mineshafts/basalt",
+        "repurposed_structures:chests/mineshafts/crimson",
+        "repurposed_structures:chests/mineshafts/nether",
+        "repurposed_structures:chests/mineshafts/soul",
+        "repurposed_structures:chests/mineshafts/warped"
+      ],
+      "pool": "everyonesloot:nether",
+      "rolls": 1
+    },
+    { "tables": ["repurposed_structures:chests/mineshafts/end"], "pool": "everyonesloot:end", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/mineshafts/*"], "pool": "everyonesloot:overworld_common", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/monuments/nether"], "pool": "everyonesloot:nether", "rolls": 2 },
+    { "tables": ["repurposed_structures:chests/monuments/*"], "pool": "everyonesloot:overworld_rare", "rolls": 2 },
+    {
+      "tables": [
+        "repurposed_structures:chests/outposts/basalt",
+        "repurposed_structures:chests/outposts/crimson",
+        "repurposed_structures:chests/outposts/nether_brick",
+        "repurposed_structures:chests/outposts/soul",
+        "repurposed_structures:chests/outposts/warped"
+      ],
+      "pool": "everyonesloot:nether",
+      "rolls": 1
+    },
+    { "tables": ["repurposed_structures:chests/outposts/ocean"], "pool": "everyonesloot:ocean", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/outposts/*"], "pool": "everyonesloot:overworld_common", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/pyramids/end", "repurposed_structures:trapped_chests/pyramids/end"], "pool": "everyonesloot:end", "rolls": 1 },
+    { "tables": ["repurposed_structures:trapped_chests/pyramids/nether", "repurposed_structures:trapped_chests/temples/warped"], "pool": "everyonesloot:nether", "rolls": 1 },
+    { "tables": ["repurposed_structures:trapped_chests/pyramids/ocean"], "pool": "everyonesloot:ocean", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/pyramids/*", "repurposed_structures:trapped_chests/pyramids/*"], "pool": "everyonesloot:overworld_common", "rolls": 1 },
+    {
+      "tables": [
+        "repurposed_structures:chests/temples/basalt",
+        "repurposed_structures:chests/temples/crimson",
+        "repurposed_structures:chests/temples/soul",
+        "repurposed_structures:chests/temples/warped",
+        "repurposed_structures:chests/temples/wasteland"
+      ],
+      "pool": "everyonesloot:nether",
+      "rolls": 1
+    },
+    { "tables": ["repurposed_structures:chests/temples/ocean"], "pool": "everyonesloot:ocean", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/temples/taiga"], "pool": "everyonesloot:overworld_common", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/ruined_portals/end/*"], "pool": "everyonesloot:end", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/ruins/nether"], "pool": "everyonesloot:nether", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/ruins/*/small"], "pool": "everyonesloot:overworld_common", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["repurposed_structures:chests/ruins/*/large"], "pool": "everyonesloot:overworld_common", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/shipwrecks/end/treasure"], "pool": "everyonesloot:end", "rolls": 2 },
+    { "tables": ["repurposed_structures:chests/shipwrecks/end/*"], "pool": "everyonesloot:end", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["repurposed_structures:chests/shipwrecks/*/treasure"], "pool": "everyonesloot:nether", "rolls": 2 },
+    { "tables": ["repurposed_structures:chests/shipwrecks/**"], "pool": "everyonesloot:nether", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["repurposed_structures:chests/strongholds/nether_*"], "pool": "everyonesloot:nether", "rolls": 1 },
+    { "tables": ["repurposed_structures:shulker_boxes/**"], "pool": "everyonesloot:end", "rolls": 1 },
+    { "tables": ["repurposed_structures:chests/villages/crimson_*", "repurposed_structures:chests/villages/warped_*"], "pool": "everyonesloot:nether", "rolls": { "min": 0, "max": 1 } },
+    { "tables": ["repurposed_structures:chests/villages/*"], "pool": "everyonesloot:village", "rolls": 1 }
+  ]
+}

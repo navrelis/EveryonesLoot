@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "everyonesloot:chest"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "everyonesloot:chest_opened"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "everyonesloot:chest_trapped"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "everyonesloot:chest_trapped_opened"
+    }
+  ]
+}

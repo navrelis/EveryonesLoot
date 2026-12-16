@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "dusted=0": {
+      "model": "everyonesloot:block/suspicious_sand"
+    },
+    "dusted=1": {
+      "model": "everyonesloot:block/suspicious_sand"
+    },
+    "dusted=2": {
+      "model": "everyonesloot:block/suspicious_sand"
+    },
+    "dusted=3": {
+      "model": "everyonesloot:block/suspicious_sand"
+    }
+  }
+}

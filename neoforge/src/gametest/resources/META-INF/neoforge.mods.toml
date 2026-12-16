@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="${neoforge_loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="lootr_gametest"
+version="${version}"
+displayName="Everyone's Loot Game Tests"
+description='''In-game tests for Everyone's Loot. Development only; not part of the release.'''
+
+[[mixins]]
+config="lootr_gametest.mixins.json"
+
+[[dependencies.lootr_gametest]]
+modId="${mod_id}"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.lootr_gametest]]
+modId="neoforge"
+type="required"
+versionRange="[${neoforge_version_range_min},)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.lootr_gametest]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"

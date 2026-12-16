@@ -1,0 +1,7 @@
+{
+  "required_mods": ["eternalnether"],
+  "entries": [
+    { "tables": ["eternalnether:chests/citadel", "eternalnether:chests/**treasure*"], "pool": "everyonesloot:nether", "rolls": 2 },
+    { "tables": ["eternalnether:chests/**"], "pool": "everyonesloot:nether", "rolls": 1 }
+  ]
+}

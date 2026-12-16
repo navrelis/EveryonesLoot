@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "lootr_gametest",
+  "version": "${version}",
+  "name": "Everyone's Loot Game Tests",
+  "description": "In-game tests for Everyone's Loot. Development only; not part of the release.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "noobanidus.mods.lootr.fabric.gametest.FabricTestPlatform"
+    ],
+    "fabric-gametest": [
+      "noobanidus.mods.lootr.gametest.LootrSmokeTests",
+      "noobanidus.mods.lootr.gametest.LootrDefectFixTests",
+      "noobanidus.mods.lootr.gametest.LootrItemBanTests",
+      "noobanidus.mods.lootr.gametest.LootrIntegratedLootTests",
+      "noobanidus.mods.lootr.gametest.LootrCoreTests",
+      "noobanidus.mods.lootr.gametest.LootrVerifyTests",
+      "noobanidus.mods.lootr.gametest.LootrPerformanceFixTests",
+      "noobanidus.mods.lootr.gametest.LootrLocateTests",
+      "noobanidus.mods.lootr.gametest.LootrPersonalCycleTests",
+      "noobanidus.mods.lootr.gametest.LootrMigrationTests"
+    ]
+  },
+  "mixins": [
+    "lootr_gametest.mixins.json"
+  ],
+  "depends": {
+    "everyonesloot": "*"
+  }
+}

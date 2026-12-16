@@ -1,0 +1,15 @@
+{
+  "loader": "everyonesloot:barrel",
+  "textures": {
+    "particle": "everyonesloot:block/barrel_top_open"
+  },
+  "unopened": {
+    "parent": "everyonesloot:block/lootr_barrel_unopened_open"
+  },
+  "opened": {
+    "parent": "everyonesloot:block/lootr_opened_barrel_open"
+  },
+  "vanilla": {
+    "parent": "minecraft:block/barrel_open"
+  }
+}

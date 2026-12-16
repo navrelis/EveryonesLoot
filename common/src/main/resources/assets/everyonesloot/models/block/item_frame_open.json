@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/template_item_frame",
+  "textures": {
+    "back": "minecraft:block/item_frame",
+    "particle": "everyonesloot:block/silver_planks",
+    "wood": "everyonesloot:block/silver_planks"
+  }
+}

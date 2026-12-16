@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "top": "everyonesloot:block/opened_barrel_top",
+    "side": "everyonesloot:block/opened_barrel_side",
+    "bottom": "everyonesloot:block/opened_barrel_bottom",
+    "particle": "everyonesloot:block/opened_barrel_top"
+  }
+}

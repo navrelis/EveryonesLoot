@@ -1,0 +1,62 @@
+{
+  "required": true,
+  "package": "noobanidus.mods.lootr.common.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "noobanidus.mods.lootr.common.itemban.LootRollHook",
+  "mixins": [
+    "accessor.AccessorMixinBaseContainerBlockEntity",
+    "accessor.AccessorMixinBlock",
+    "accessor.AccessorMixinBrushableBlockEntity",
+    "accessor.AccessorMixinChunkMap",
+    "accessor.AccessorMixinCommandSourceStack",
+    "accessor.AccessorMixinDimensionDataStorage",
+    "accessor.AccessorMixinFallingBlockEntity",
+    "accessor.AccessorMixinItemFrame",
+    "accessor.AccessorMixinJigsawStructure",
+    "accessor.AccessorMixinListPoolElement",
+    "accessor.AccessorMixinLootTable",
+    "accessor.AccessorMixinMinecraftServer",
+    "accessor.AccessorMixinShulkerBoxMenu",
+    "accessor.AccessorMixinSinglePoolElement",
+    "brushing.MixinBrushItem",
+    "cat.MixinCatSitOnBlockGoal",
+    "chest_blocking.MixinChestBlock",
+    "elytra.MixinEndCityPieces$EndCityPiece",
+    "falling.MixinFallingBlockEntity",
+    "filter.MixinLootTable",
+    "hopper.MixinAbstractContainerMenu",
+    "hopper.MixinEntitySelector",
+    "hopper.MixinHopperBlockEntity",
+    "integratedloot.MixinExplorationMapFunction",
+    "integratedloot.MixinLootTable",
+    "integration.create.MixinSchematicPrinter",
+    "itemban.MixinLootTable",
+    "lock.MixinBaseContainerBlockEntity",
+    "migration.MixinDataPackConfig",
+    "migration.MixinMinecraftServer",
+    "migration.MixinMultiPackResourceManager",
+    "migration.MixinResourceLocation",
+    "poi.MixinPoiType",
+    "poi.MixinPoiTypes",
+    "redstone.MixinAbstractContainerMenu",
+    "spawn.MixinServerGamePacketListenerImpl",
+    "structure_saving.MixinStructureTemplate",
+    "team.MixinScoreboard",
+    "ticker.MixinBrushableBlockEntity",
+    "ticker.MixinLevelChunk",
+    "ticker.MixinRandomizableContainer",
+    "ticker.MixinStructureTemplate"
+  ],
+  "client": [
+    "accessor.AccessorMixinLevelRenderer",
+    "particle_spawning.MixinFrustum$TestPoint",
+    "sync.MixinClientLevel"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8",
+  "mixinextras": {
+    "minVersion": "0.5.0"
+  }
+}
